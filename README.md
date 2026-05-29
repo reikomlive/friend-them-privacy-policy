@@ -1,1 +1,0 @@
-# friend-them-privacy-policy
